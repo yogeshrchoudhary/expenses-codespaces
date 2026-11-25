@@ -2,3 +2,19 @@ To Read
 https://devblogs.microsoft.com/dotnet/understanding-the-whys-whats-and-whens-of-valuetask/
 
 
+TRAVEL PLANS for 26-Nov-2026:
+MAN-EUS			>> booked 
+	- leave MAN (18:14)
+	- reaches EUS (20:27)
+EUS-KingsX		>> walk		
+	- reach (20:40)
+KingsX-Gatwick	
+	- leaves KingsX (20:50)
+	- reaches Gatwick (21:34)
+VIC-WWO
+	- leaves VIC (21:16)
+	- reaches Clapham	(21:22)
+	- reaches East Croydon (21:32)
+	- reaches Gatwick (21:48)
+
+
