@@ -8,7 +8,7 @@ https://www.onthemarket.com/details/16203007/
 2 bedroom flat to rent, The Blake Building, Admirals Quay, Ocean Way, SO14
 https://www.onthemarket.com/details/20832712/
 
-## 3. Sat, 12-Dec 12:00
+## 3. Sat, 12-Dec 12:00 - CANCELLED 
 1 bedroom flat to rent, Bernard Street, Hampshire SO14
 https://www.onthemarket.com/details/18656681/
 
