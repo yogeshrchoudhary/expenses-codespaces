@@ -4,7 +4,7 @@
 2 bedroom flat to rent, High Street, Hampshire SO14
 https://www.onthemarket.com/details/16203007/
 
-## 2. Tue, 12-Dec, 11:15
+## 2. Sat, 12-Dec, 11:15
 2 bedroom flat to rent, The Blake Building, Admirals Quay, Ocean Way, SO14
 https://www.onthemarket.com/details/20832712/
 
