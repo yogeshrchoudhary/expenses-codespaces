@@ -170,3 +170,17 @@
 7.  Standing instructions vs Knowledge base
     - __Standing instructions:__ Tells Claude the **HOW TO BEHAVE**
     - __Knowledge Base:__ Tells Claude **WHAT IT KNOWS**
+
+## Unit 05: Choosing Models
+1. Haiku:
+    - Fastest and most efficient (in terms of cost)
+    - when speed matters over quality
+    - useful for high-volume work
+    - when task types are structured for example
+      - classification
+      - formatting
+      - straightforward summarization
+2. Sonnet:
+    - Balanced
+    - 
+3. Opus:
