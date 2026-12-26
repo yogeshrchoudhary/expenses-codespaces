@@ -167,4 +167,6 @@
         - Adding of Key Facts to Memory manually can be done via Memory Settings
         - This is instead of routing to a Project’s Knowledge base
 
-7.  
+7.  Standing instructions vs Knowledge base
+    - __Standing instructions:__ Tells Claude the **HOW TO BEHAVE**
+    - __Knowledge Base:__ Tells Claude **WHAT IT KNOWS**
