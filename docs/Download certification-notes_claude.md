@@ -172,15 +172,86 @@
     - __Knowledge Base:__ Tells Claude **WHAT IT KNOWS**
 
 ## Unit 05: Choosing Models
-1. Haiku:
+1. **Haiku:**
     - Fastest and most efficient (in terms of cost)
-    - when speed matters over quality
-    - useful for high-volume work
-    - when task types are structured for example
+    - use this model when speed matters over quality
+    - use for high-volume work
+    - use when task types are structured for example your task is related to
       - classification
       - formatting
       - straightforward summarization
 2. Sonnet:
     - Balanced
-    - 
+    - Use for most professional scenarios, for example your task involves
+      - drafting
+      - synthesis
+      - analysis
+      - research assistance
+      - document review
+    - Used for most knowledge-worker related work
+    - Sonnet is always a good starting point
+    - If you find Sonnet is falling short of quality then use Opus
+    - If you think your task is not complex, but structured and straightforward then prefer Haiku
 3. Opus:
+    - This is a higher capability model than Sonnet
+    - Use Opus for scenarios which require,
+      - nuanced judegement
+      - complex multi-step process
+      - interpreting ambiguous inputs
+      - any work that outranks speed with highest quality
+    - Typically used when,
+      - you have to make client-facing deliverables
+      - analyse complex documents
+      - strategic planning
+      - syntheise high-stake work which is sourced from multiple places
+4. Fable:
+    - This model provides the highest quality, but is the most expensive in terms of cost
+    - this model isn't covered in the certification exam
+
+## Unit 06: Context management
+1. Model selection and capability configuration tells Claude **what** to do in a session
+2. Conext management tells Claude **how long** it can **do it well**
+3. **Why do we need Context Managment:**
+    - Every Claude conversation has a finite working-memory budget which runs down as the conversation grows
+    - By managing context, the sessions are kept 'coherent' through long complex work
+4. Context Window
+    - Every Claude session has a working memory limit
+    - This memory limit fills up as conversations grow and you upload documents
+    - When the memory is reached Claude.ai summarizes earlier messages to make room
+    - This is how the full history remains available
+    - But this introduces another problem, for example,
+      - responses were more relevant in the first 10 minutes of the conversation
+      - however after 90 minutes Claude seems to ignore the instructions earlier given
+      - this is because those instructions details are lost during summarization
+5. How do we know that a conversation needs intervention?
+    - Claude stops following instructions that it followed earlier in the session
+    - Responses address only the recent exchanges without referring to earlier decisions or context
+    - Accuracy drops in ways that are consistent with early-sessions context
+6. 3-ways to handle responses when context degrades
+    - **Restart:**
+      - Restart the conversation, if you think the conversation has deviated from the initial context
+      - Note, every conversation within a Project carries the Project's Knowledge Base and Standing Instructions. So restarting would still have these Standing Instuctions and Project's Knowledgebase
+      - Also consider restarting the conversation when you have a new task within the same session
+    - **Summarize:**
+      - It also help to ask Claude to Summarize - key decisions, work in progress and open questions after every conversation
+      - Paste this summary at the start of every conversation, thereby ensuring the original context is never degrated
+    - **Persist:**
+      - If there's new information generated or gained which you think would be useful for future sessions, save this new information to the Memory or the Project's Knowledgebase
+      - Doing so is more efficient (or less costly) than re-entering the same details again and again
+  7. Memory curation
+      - Memory can go stale. Information that maybe relevant 3 months back may no longer be valid.
+      - Keep it up to date regularly by deleting entries that are no longer correct and by updating existing information
+      - **ACCURACY over VOLUME:** The ACCURACY of stored memory matters more than the VOLUME
+  8. Usage limits
+      - based on multiple time windows viz.
+          1. session wide usage limit
+          2. weekly usage limit
+      - for higher models, the usage limit can run out quickly
+      - for any intensive work, 
+        - better to break down your work into smaller tasks
+        - then handle each task in it's own session using appropriate models
+        - save interim progress to the project's knowledge base using summaries
+          - so generate a summary
+          - save that summary to a project's knowledge base
+          - restart your conversation
+  
